@@ -38,3 +38,15 @@ Testing-methodology reference for the matrix itself — Hamel Husain's evals/err
 - **Deterministic over LLM-as-judge**: every matrix case is a pure assertion — no model-judged checks; a deterministic conformance kit beats a judge on cost, determinism and replay.
 - **Error-analysis-driven case growth**: new matrix cases are added from *observed* failure samples (a server failed a way the matrix missed ⇒ new named case), never from speculative enumeration.
 - **Versioned eval corpus**: the matrix is versioned with the library; a conformance result names the matrix version, so green/ red is reproducible across time.
+
+## Property-based engine: Hegel (@hegeldev/hegel)
+
+Property predicates from the specodelic layers (the `Properties` tables'
+`generator`/`predicate` cells) run as **Hegel properties** under vitest:
+`hegel.test((tc) => ...)` with `tc.draw(gs...)` generators, native shrink +
+replay on failure (engine verified on Node 26 / linux-amd64 by the repo's
+hegel smoke test). Hegel complements the hamel.dev methodology section above:
+hamel governs *which* cases exist; Hegel executes the invariant-shaped ones as
+generated properties instead of hand-written examples. Matrix cases stay
+deterministic assertions; Hegel covers the invariant predicates (cap, clamp,
+provenance completeness, shape exclusivity) over generated envelopes/pages.

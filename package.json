@@ -3,14 +3,17 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "description": "Shared TypeScript building blocks for stateless, statically-deployable MCP servers (Cloudflare Workers) — the genesis analogue for MCPs.",
+  "description": "Shared TypeScript building blocks for stateless, statically-deployable MCP servers (Cloudflare Workers) \u2014 the genesis analogue for MCPs.",
   "scripts": {
     "lint": "eslint .",
-    "lint:fix": "eslint . --fix"
+    "lint:fix": "eslint . --fix",
+    "test": "vitest run"
   },
   "devDependencies": {
+    "@hegeldev/hegel": "^0.6.11",
     "eslint": "^9.17.0",
     "typescript": "^5.7.0",
-    "typescript-eslint": "^8.18.0"
+    "typescript-eslint": "^8.18.0",
+    "vitest": "^5.1.2"
   }
 }
