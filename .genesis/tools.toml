@@ -1,16 +1,9 @@
-[tools.pretender]
-description = "Multi-language structural code-quality checks"
+[tools.dont]
+description = "Epistemic discipline for autonomous LLM workflows — grounded-claim state machine"
 
-[tools.pretender.detector]
-type = "file"
-path = "pretender.toml"
-
-[tools.vampiro]
-description = "A program analysis tool for verifying compliance with laws and policies"
-
-[tools.vampiro.detector]
+[tools.dont.detector]
 type = "directory"
-path = ".vampiro"
+path = ".dont"
 
 [tools.espectacular]
 description = "Spec-test correspondence enforcer"
@@ -19,12 +12,19 @@ description = "Spec-test correspondence enforcer"
 type = "directory"
 path = ".espectacular"
 
-[tools.wai]
-description = "Workflow manager for AI-assisted development"
+[tools.pretender]
+description = "Multi-language structural code-quality checks"
 
-[tools.wai.detector]
-type = "directory"
-path = ".wai"
+[tools.pretender.detector]
+type = "file"
+path = "pretender.toml"
+
+[tools.specodelic]
+description = "Specodelic spec format linter + pipeline (spk)"
+
+[tools.specodelic.detector]
+type = "file"
+path = "AGENTS.md"
 
 [tools.testaruda]
 description = "Language-agnostic test selection engine"
@@ -33,9 +33,16 @@ description = "Language-agnostic test selection engine"
 type = "file"
 path = "testaruda.toml"
 
-[tools.dont]
-description = "Epistemic discipline for autonomous LLM workflows — grounded-claim state machine"
+[tools.vampiro]
+description = "A program analysis tool for verifying compliance with laws and policies"
 
-[tools.dont.detector]
+[tools.vampiro.detector]
 type = "directory"
-path = ".dont"
+path = ".vampiro"
+
+[tools.wai]
+description = "Workflow manager for AI-assisted development"
+
+[tools.wai.detector]
+type = "directory"
+path = ".wai"
