@@ -23,3 +23,4 @@
 
 - [ ] 4.1 Run the matrix against reference handles from the three prior changes as the kit's own suite — all green
 - [ ] 4.2 Refactor: confirm no network surface in public API (import-lint); green build, export `src/features/conformance`
+- [ ] 4.3 Wire espectacular contracts: `ah scenario new` for every scenario in `specs/conformance-matrix`, contracts referencing the matching vitest tests from tasks 1–3; `ah check` overlay clean before archive

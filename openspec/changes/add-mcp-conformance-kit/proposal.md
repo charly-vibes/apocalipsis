@@ -23,6 +23,7 @@ Each portfolio server would otherwise hand-write its own tests for the same stat
 
 ## Impact
 
+- **Apply order:** last — after all three prior changes (asserts their contracts)
 - New code under `src/features/conformance`; consumes core envelope/errors/datasets/pagination contracts
 - Dev-dependency only for consumers (vitest adapter); no runtime dependency added to servers
 - Depends on all three prior changes (asserts their contracts); unblocks portfolio servers' TDD flow

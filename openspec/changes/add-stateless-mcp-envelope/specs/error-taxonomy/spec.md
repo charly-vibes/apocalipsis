@@ -32,7 +32,11 @@ Mapping from low-level failures (fetch failure, timeout, schema violation) to ta
 
 #### Scenario: Timeout maps to a retryable code
 - **WHEN** an origin or dataset access times out
-- **THEN** the mapping helper yields a retryable taxonomy code, never `NOT_FOUND`
+- **THEN** the mapping helper yields `SOURCE_UNAVAILABLE` with `retryable:true` — never `NOT_FOUND`
+
+#### Scenario: Caller errors still identify the served edition
+- **WHEN** a domain error is produced for a caller-side condition (e.g. `INVALID_INPUT`)
+- **THEN** the error envelope still carries provenance echoing the currently served `dataset_version`
 
 ### Requirement: Transport faults stay protocol-level
 

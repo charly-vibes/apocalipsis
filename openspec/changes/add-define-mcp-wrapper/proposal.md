@@ -23,6 +23,7 @@ Without a single opinionated seam, every server re-wires envelope validation, er
 
 ## Impact
 
+- **Apply order:** after `add-stateless-mcp-envelope` and `add-mcp-datasets-pagination`, before `add-mcp-conformance-kit`
 - New code under `src/features/mcp-handler`; imports `core/envelope`, `core/errors`, `core/datasets`, `core/pagination`
 - New dependency: the official MCP TypeScript SDK (`@modelcontextprotocol/sdk`) — the only transport touchpoint in the library
 - Requires `add-stateless-mcp-envelope` and `add-mcp-datasets-pagination` (wires their contracts)

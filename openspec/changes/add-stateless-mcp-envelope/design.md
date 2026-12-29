@@ -22,7 +22,7 @@ Greenfield TypeScript library; layout contract `src/core` (substrate) vs `src/fe
 - **Zod schemas are the single source of truth** (`envelopeSuccessSchema`, `envelopeErrorSchema`, `provenanceSchema`); TypeScript types and `outputSchema` JSON are derived, never hand-written. Alternative (plain TS types + helpers) rejected at Direction phase: no runtime enforcement.
 - **Envelope lives in `src/core/envelope`, taxonomy in `src/core/errors`** — both substrate: every future feature may use them.
 - **`errorOf(exception)` mapping table** in `core/errors`: fetch/abort → `SOURCE_UNAVAILABLE` (retryable), timeout → `SOURCE_UNAVAILABLE` (retryable), zod/schema violation on input → `INVALID_INPUT`. Unmapped exceptions rethrow — silent misclassification is worse than a loud failure.
-- **Validation-failure fallback is a core function** (`envelopeInvalidFallback(reason)`), not handler logic, so F5 wires it in one call and F6 can assert it in-process.
+- **Validation-failure fallback is a core function** (`envelopeInvalidFallback(reason)`), not handler logic, so F5 wires it in one call and F6 can assert it in-process. Ordering versus exception mapping is owned by the wrapper (see `add-define-mcp-wrapper` design — validation failure wins).
 - **Provenance echo**: list helpers (`withItemEcho(items)`) stamp `dataset_version` per item at construction time.
 
 ## Risks / Trade-offs

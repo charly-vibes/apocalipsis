@@ -19,3 +19,4 @@
 ## 4. Tidy
 
 - [ ] 4.1 Refactor: confine all SDK imports to `features/mcp-handler`; green build; core verified SDK-free (import-lint check)
+- [ ] 4.2 Wire espectacular contracts: `ah scenario new` for every scenario in `specs/mcp-handler-binding`, contracts referencing the matching vitest tests from tasks 1–3; `ah check` overlay clean before archive

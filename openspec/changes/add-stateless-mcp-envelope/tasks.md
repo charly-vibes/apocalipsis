@@ -26,4 +26,5 @@
 ## 5. Conformance groundwork + tidy
 
 - [ ] 5.1 RED: pure-function assertion set for this change's scenarios (missing-source, invalid-envelope fallback, echo presence, code mapping) exported from `src/core/envelope` test kit — implement as fixtures — GREEN
-- [ ] 5.2 Refactor pass: dedupe schema derivation, tighten exports; all tests stay green; build produces typed entry points `src/core/envelope`, `src/core/errors`
+- [ ] 5.2 Wire espectacular contracts: `ah scenario new` for every scenario in `specs/tool-envelope` + `specs/error-taxonomy`, each contract's `[[tests]]` referencing the matching vitest test from tasks 2–4; `ah check` overlay clean before archive
+- [ ] 5.3 Refactor pass: dedupe schema derivation, tighten exports; all tests stay green; build produces typed entry points `src/core/envelope`, `src/core/errors`

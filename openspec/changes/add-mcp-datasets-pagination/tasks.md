@@ -20,3 +20,4 @@
 ## 4. Tidy
 
 - [ ] 4.1 Refactor: extract shared R2-source type, dedupe cache logic; green build, exports `src/core/datasets`, `src/core/pagination`
+- [ ] 4.2 Wire espectacular contracts: `ah scenario new` for every scenario in `specs/versioned-datasets` + `specs/bounded-pagination`, contracts referencing the matching vitest tests from tasks 1–3; `ah check` overlay clean before archive

@@ -12,7 +12,7 @@ Tool results MUST be returned in exactly one envelope shape: success `{ok:true, 
 
 #### Scenario: Successful tool call returns the success shape
 - **WHEN** a tool completes and produces a payload
-- **THEN** the response is `{ok:true, result, provenance, meta}` where `meta` is present (possibly empty fields omitted per capability)
+- **THEN** the response is `{ok:true, result, provenance, meta}` where `meta` is always present as an object; its pagination fields appear only for list-shaped tools
 
 #### Scenario: Domain failure returns the error shape, never a thrown protocol fault
 - **WHEN** a tool determines the request cannot be satisfied from its data (e.g. unknown record id)

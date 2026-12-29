@@ -18,6 +18,10 @@ Loading a dataset MUST yield `{content, dataset_version, retrieved_at}` where `d
 - **WHEN** an R2-sourced dataset is loaded on a fresh isolate
 - **THEN** the returned `dataset_version` equals the version recorded for that object in its manifest
 
+#### Scenario: retrieved_at reflects origin retrieval, not cache reuse
+- **WHEN** a dataset loaded on one request is served from the isolate cache to later requests
+- **THEN** `retrieved_at` remains the original origin fetch time for every served copy, not the cache-hit time
+
 ### Requirement: Callers can pin a dataset version
 
 `getDataset(source, version?)` MUST accept a pin; when the served version differs from the pin, loading MUST fail with `STALE_DATASET` rather than silently returning different data.

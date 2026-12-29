@@ -30,6 +30,14 @@ Paging MUST define empty datasets and out-of-range offsets: `total: 0` ⇒ empty
 - **WHEN** `offset` exceeds `total`
 - **THEN** the page is empty, `offset` echoes the clamped value (`total`), and `hasMore` is `false`
 
+#### Scenario: Malformed offset is INVALID_INPUT, distinct from range clamp
+- **WHEN** `offset` is negative or non-integer
+- **THEN** the tool returns an `INVALID_INPUT` domain error — range clamping never applies to malformed shapes
+
+#### Scenario: Zero limit is INVALID_INPUT
+- **WHEN** `limit` is `0`
+- **THEN** the tool returns an `INVALID_INPUT` domain error — a page must contain at most `cap` and at least one item if any exist
+
 ### Requirement: Pages are deterministic per dataset version
 
 For identical input parameters against the same dataset version, paging MUST produce identical results (same items, same order, same meta).
