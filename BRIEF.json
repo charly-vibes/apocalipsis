@@ -1,0 +1,262 @@
+{
+  "ok": true,
+  "envelope_version": "0.1",
+  "cli_version": "0.5.1",
+  "envelope_kind": "ok",
+  "data": {
+    "schema_version": "brief.v1",
+    "as_of": "2026-12-29",
+    "generated_at": "2026-12-29T23:43:41.647985252Z",
+    "sources": [
+      {
+        "name": "beads",
+        "status": "present",
+        "observed_at": "2026-12-29T21:32:12Z",
+        "staleness": "fresh",
+        "detail": null
+      },
+      {
+        "name": "git",
+        "status": "present",
+        "observed_at": "2026-12-29T21:32:19Z",
+        "staleness": "fresh",
+        "detail": null
+      },
+      {
+        "name": "openspec",
+        "status": "present",
+        "observed_at": "2026-12-29T20:53:53Z",
+        "staleness": "fresh",
+        "detail": null
+      },
+      {
+        "name": "whisper",
+        "status": "missing",
+        "observed_at": null,
+        "staleness": "unknown",
+        "detail": null
+      },
+      {
+        "name": "curation",
+        "status": "present",
+        "observed_at": "2026-12-29T23:42:23.329728941Z",
+        "staleness": "fresh",
+        "detail": null
+      }
+    ],
+    "curation": {
+      "updated_at": "2026-12-29T23:42:23.329728941Z",
+      "confirmed_at": "2026-12-29T00:00:00Z"
+    },
+    "purpose_lite": "Shared TypeScript building blocks for stateless, statically-deployable MCP servers on Cloudflare Workers — the genesis analogue for MCPs: envelope+provenance, error taxonomy, versioned datasets, bounded pagination, thin defineMcp wrapper, conformance kit.",
+    "focus": [
+      {
+        "id": "apocalipsis-2gw",
+        "title": "Apply add-stateless-mcp-envelope (F0-F2): unified envelope, provenance, error taxonomy",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 0,
+        "reason": "Chain head: apply add-stateless-mcp-envelope (F0-F2) — every other apply ticket depends on it; its vitest suite becomes the chain's pass-to-pass baseline.",
+        "confirmed_at": "2026-12-29"
+      }
+    ],
+    "in_flight": [
+      {
+        "id": "apocalipsis-2gw",
+        "title": "Apply add-stateless-mcp-envelope (F0-F2): unified envelope, provenance, error taxonomy",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 0,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "apocalipsis-55f",
+        "title": "Apply add-mcp-conformance-kit (F6): corpus adversarial matrix as shared vitest helpers",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "apocalipsis-qyq"
+        ],
+        "age_days": 0,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "apocalipsis-6a5",
+        "title": "Apply add-mcp-datasets-pagination (F3-F4): versioned datasets, bounded pagination",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "apocalipsis-2gw"
+        ],
+        "age_days": 0,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "apocalipsis-dfs",
+        "title": "Fix ddl shims PATH: ~/.ddl/shims missing from shell PATH — podras/kaya invisible",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 0,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "apocalipsis-qyq",
+        "title": "Apply add-define-mcp-wrapper (F5): thin defineMcp on official SDK",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "apocalipsis-2gw",
+          "apocalipsis-6a5"
+        ],
+        "age_days": 0,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
+    "blocked": [
+      {
+        "id": "apocalipsis-55f",
+        "title": "Apply add-mcp-conformance-kit (F6): corpus adversarial matrix as shared vitest helpers",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "apocalipsis-qyq"
+        ],
+        "age_days": 0,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "apocalipsis-6a5",
+        "title": "Apply add-mcp-datasets-pagination (F3-F4): versioned datasets, bounded pagination",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "apocalipsis-2gw"
+        ],
+        "age_days": 0,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "apocalipsis-qyq",
+        "title": "Apply add-define-mcp-wrapper (F5): thin defineMcp on official SDK",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "apocalipsis-2gw",
+          "apocalipsis-6a5"
+        ],
+        "age_days": 0,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
+    "next": [
+      {
+        "id": "apocalipsis-dfs",
+        "title": "Fix ddl shims PATH: ~/.ddl/shims missing from shell PATH — podras/kaya invisible",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 0,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
+    "parked": [
+      {
+        "id": "apocalipsis-6md",
+        "reason": "Upstream ddl doctor false-fail on .ddl/config.toml — cosmetic, gate unaffected; resurface when filing the upstream report.",
+        "parked_at": "2026-12-29",
+        "confirmed_at": "2026-12-29",
+        "resurface": "event:upstream-report-filed"
+      },
+      {
+        "id": "apocalipsis-udb",
+        "reason": "Upstream ddl bug (install stamps no lock) — fix already landed locally via tools.toml pin + sync; resurface when filing the upstream report.",
+        "parked_at": "2026-12-29",
+        "confirmed_at": "2026-12-29",
+        "resurface": "event:upstream-report-filed"
+      }
+    ],
+    "needs_retriage": [],
+    "recent": [
+      {
+        "sha": "2b689d4ffa780ff89e1cd43d11de38d23d94a991",
+        "committed_at": "2026-12-29T21:32:19Z",
+        "subject": "Apply issue-review fixes: metadata sweep on all tickets",
+        "outcome": null
+      },
+      {
+        "sha": "0fc76cb57d6f0389fb9b99e60325125c24b47966",
+        "committed_at": "2026-12-29T21:00:52Z",
+        "subject": "Record tracer-bullet issue review (passes 0-5): verdict NEEDS_UPDATES",
+        "outcome": null
+      },
+      {
+        "sha": "21781888dacc5e7e9aebe1934447f14d75077590",
+        "committed_at": "2026-12-29T20:57:09Z",
+        "subject": "Close umbrella 211 (planning complete, absorbed by apply chain) — unblocks apocalipsis-2gw",
+        "outcome": null
+      },
+      {
+        "sha": "121403ba4336b5b75d2f774fe8f275d325506722",
+        "committed_at": "2026-12-29T20:56:46Z",
+        "subject": "Create 4 apply tickets chained in apply order; 211 becomes umbrella",
+        "outcome": null
+      },
+      {
+        "sha": "4f02b6418afcbe54e3c771bc9e127dc3961bcbe5",
+        "committed_at": "2026-12-29T20:53:53Z",
+        "subject": "Add specodelic dual-format layers to all 4 changes — spk compliant",
+        "outcome": null
+      }
+    ],
+    "health": {
+      "status": "amber",
+      "basis": "human",
+      "signals": [
+        {
+          "kind": "orphan_commits",
+          "reason": "14 commits in the 14-day window link no tracker id or open work-item path: 0fc76cb57d6f0389fb9b99e60325125c24b47966 (Record tracer-bullet issue review (passes 0-5): verdict NEEDS_UPDATES); 121403ba4336b5b75d2f774fe8f275d325506722 (Create 4 apply tickets chained in apply order; 211 becomes umbrella); 1955cbfb02d57217c7831c88a5d8f845db11b515 (Bootstrap apocalipsis with ddl: fleet wiring, gates, research + design capture); 1c545545fadd8578723f747d11ed464ecbed1f10 (Rule of 5 review (TypeSafe-verified) of 4 change proposals: verdict pass); 2b689d4ffa780ff89e1cd43d11de38d23d94a991 (Apply issue-review fixes: metadata sweep on all tickets); 2cb6a493cb21c7841568078f53d9c0179faa7ce2 (Rule of 5 review (TypeSafe-verified) of design matrix: verdict needs-work); 428a74ed0fd51ef5ec08389adbbfe5e4e0ac2102 (Add 4 OpenSpec change proposals: envelope, datasets+pagination, wrapper, conformance); 4f02b6418afcbe54e3c771bc9e127dc3961bcbe5 (Add specodelic dual-format layers to all 4 changes — spk compliant); 5d14e52126b4e60e556cad68887610d64add9fab (Lock ah (espectacular) in tool env — same shim-vs-lock drift as specodelic); 767a2dcc6bef79b894f01cea40e50306a28ba2ea (Add design matrix for main features (wai): envelope, errors, pagination, datasets, handler, conformance); 7fdfe09e34eee46fe332ab0c8829f7b43d52984c (Fix Rule-of-5 findings in design matrix: F0 unified envelope, F4 version pin, ENVELOPE_INVALID fallback); 8de565b7e1c06bb7a1be89b559d4c834f8e7e119 (Fix all Rule-of-5 findings in the 4 change proposals); 8e14fb7bed1f49a00f6f2b4f7841b8c3c13ab16c (bd init: initialize beads issue tracking); fa6253f45e2e114df4ea97751fe9874e6a4b5170 (Initial commit)"
+        },
+        {
+          "kind": "spec_change_without_bead",
+          "reason": "openspec changes link no tracker id: `add-define-mcp-wrapper` changed 0 days ago, `add-mcp-conformance-kit` changed 0 days ago, `add-mcp-datasets-pagination` changed 0 days ago, `add-stateless-mcp-envelope` changed 0 days ago"
+        }
+      ],
+      "owner": "charly",
+      "reason": "human green downgraded by signals: orphan_commits: 14 commits in the 14-day window link no tracker id or open work-item path: 0fc76cb57d6f0389fb9b99e60325125c24b47966 (Record tracer-bullet issue review (passes 0-5): verdict NEEDS_UPDATES); 121403ba4336b5b75d2f774fe8f275d325506722 (Create 4 apply tickets chained in apply order; 211 becomes umbrella); 1955cbfb02d57217c7831c88a5d8f845db11b515 (Bootstrap apocalipsis with ddl: fleet wiring, gates, research + design capture); 1c545545fadd8578723f747d11ed464ecbed1f10 (Rule of 5 review (TypeSafe-verified) of 4 change proposals: verdict pass); 2b689d4ffa780ff89e1cd43d11de38d23d94a991 (Apply issue-review fixes: metadata sweep on all tickets); 2cb6a493cb21c7841568078f53d9c0179faa7ce2 (Rule of 5 review (TypeSafe-verified) of design matrix: verdict needs-work); 428a74ed0fd51ef5ec08389adbbfe5e4e0ac2102 (Add 4 OpenSpec change proposals: envelope, datasets+pagination, wrapper, conformance); 4f02b6418afcbe54e3c771bc9e127dc3961bcbe5 (Add specodelic dual-format layers to all 4 changes — spk compliant); 5d14e52126b4e60e556cad68887610d64add9fab (Lock ah (espectacular) in tool env — same shim-vs-lock drift as specodelic); 767a2dcc6bef79b894f01cea40e50306a28ba2ea (Add design matrix for main features (wai): envelope, errors, pagination, datasets, handler, conformance); 7fdfe09e34eee46fe332ab0c8829f7b43d52984c (Fix Rule-of-5 findings in design matrix: F0 unified envelope, F4 version pin, ENVELOPE_INVALID fallback); 8de565b7e1c06bb7a1be89b559d4c834f8e7e119 (Fix all Rule-of-5 findings in the 4 change proposals); 8e14fb7bed1f49a00f6f2b4f7841b8c3c13ab16c (bd init: initialize beads issue tracking); fa6253f45e2e114df4ea97751fe9874e6a4b5170 (Initial commit); spec_change_without_bead: openspec changes link no tracker id: `add-define-mcp-wrapper` changed 0 days ago, `add-mcp-conformance-kit` changed 0 days ago, `add-mcp-datasets-pagination` changed 0 days ago, `add-stateless-mcp-envelope` changed 0 days ago"
+    },
+    "truncation": {
+      "applied": true,
+      "omitted_counts": {
+        "recent": 12
+      }
+    },
+    "head_sha": "2b689d4ffa780ff89e1cd43d11de38d23d94a991",
+    "source_hash": "eadb30fb28ba74c6189d7bc514b2629ecde7e3dea55973d7a14e1c8b26bc89d2",
+    "warnings": [
+      {
+        "source": "whisper",
+        "code": "whisper_missing",
+        "detail": "no whisper notes found for branch `main`"
+      }
+    ]
+  },
+  "warnings": [],
+  "hints": [],
+  "meta": {
+    "duration_ms": 0,
+    "tx": null,
+    "request_id": null
+  }
+}

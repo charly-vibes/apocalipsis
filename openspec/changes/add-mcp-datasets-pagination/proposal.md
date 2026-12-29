@@ -1,5 +1,7 @@
 # Proposal — add-mcp-datasets-pagination
 
+Tracker: apocalipsis-6a5
+
 ## Why
 
 Static MCPs need immutable, identifiable datasets and responses that never blow up an agent's context — but per-server implementations drift on both. The corpus fix: version-stamped datasets with a pin parameter, and offset/limit pagination with explicit bounds. Delivers design matrix F3–F4 (Direction-of-record).

@@ -1,0 +1,31 @@
+# .ddl/podras/curation.toml — human-owned intent for this repository.
+
+purpose_lite = "Shared TypeScript building blocks for stateless, statically-deployable MCP servers on Cloudflare Workers — the genesis analogue for MCPs: envelope+provenance, error taxonomy, versioned datasets, bounded pagination, thin defineMcp wrapper, conformance kit."
+
+max_focus = 1
+
+[health]
+status = "green"
+owner = "charly"
+confirmed_at = "2026-12-29"
+reason = "Planning complete: 4 validated openspec changes, 6 spk-clean formal layers, apply chain ticketed and metadata-complete; implementation not yet started."
+
+[[focus]]
+id = "apocalipsis-2gw"
+reason = "Chain head: apply add-stateless-mcp-envelope (F0-F2) — every other apply ticket depends on it; its vitest suite becomes the chain's pass-to-pass baseline."
+focused_since = "2026-12-29"
+confirmed_at = "2026-12-29"
+
+[[parked]]
+id = "apocalipsis-udb"
+reason = "Upstream ddl bug (install stamps no lock) — fix already landed locally via tools.toml pin + sync; resurface when filing the upstream report."
+resurface = "event:upstream-report-filed"
+parked_at = "2026-12-29"
+confirmed_at = "2026-12-29"
+
+[[parked]]
+id = "apocalipsis-6md"
+reason = "Upstream ddl doctor false-fail on .ddl/config.toml — cosmetic, gate unaffected; resurface when filing the upstream report."
+resurface = "event:upstream-report-filed"
+parked_at = "2026-12-29"
+confirmed_at = "2026-12-29"

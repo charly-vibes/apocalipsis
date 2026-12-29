@@ -1,5 +1,7 @@
 # Proposal — add-define-mcp-wrapper
 
+Tracker: apocalipsis-qyq
+
 ## Why
 
 Without a single opinionated seam, every server re-wires envelope validation, error mapping, pagination and dataset loading onto `createMcpHandler` by hand — recreating exactly the drift apocalipsis exists to prevent. Delivers design matrix F5: a thin `defineMcp({tools})` registry that wires F0–F4 conventions onto the official SDK, staying deliberately under framework weight.

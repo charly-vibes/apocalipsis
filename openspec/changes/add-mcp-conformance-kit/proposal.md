@@ -1,5 +1,7 @@
 # Proposal — add-mcp-conformance-kit
 
+Tracker: apocalipsis-55f
+
 ## Why
 
 Each portfolio server would otherwise hand-write its own tests for the same statelessness guarantees — and drift in tests means drift in guarantees. The corpus supplies the adversarial matrix; this change turns it into shared pure functions so every server's RED tests are one import away. Delivers design matrix F6.

@@ -1,5 +1,7 @@
 # Proposal — add-stateless-mcp-envelope
 
+Tracker: apocalipsis-2gw
+
 ## Why
 
 Every stateless MCP server in the portfolio re-implements the same tool-result plumbing — ad-hoc result shapes, per-server error vocabularies, no provenance guarantees — and implementations drift apart. The corpus research is unambiguous: the envelope is where "missing source ⇒ cannot claim verified" becomes a guarantee instead of a comment, and agents only benefit when all servers speak one result/error vocabulary. This change delivers the core substrate (design matrix F0–F2, Direction-of-record).
