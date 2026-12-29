@@ -2,7 +2,7 @@
 
 ## 1. Scaffold the library (RED first)
 
-- [ ] 1.1 Scaffold TS package (`package.json`, `tsconfig.json`, vitest, zod dep; `src/core` layout) with a failing placeholder test that imports `src/core/envelope` — RED
+- [ ] 1.1 Extend the pre-scaffolded package (package.json + eslint flat config + typescript/typescript-eslint devDeps already present; `npm run lint` green) with vitest + zod dep and a failing placeholder test importing `src/core/envelope` — RED
 - [ ] 1.2 Make the import resolve with empty module stubs exporting nothing — GREEN for scaffold, still RED for envelope
 
 ## 2. Provenance + envelope schemas (`src/core/envelope`)

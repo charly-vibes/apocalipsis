@@ -1,0 +1,16 @@
+{
+  "name": "apocalipsis",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared TypeScript building blocks for stateless, statically-deployable MCP servers (Cloudflare Workers) — the genesis analogue for MCPs.",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "devDependencies": {
+    "eslint": "^9.17.0",
+    "typescript": "^5.7.0",
+    "typescript-eslint": "^8.18.0"
+  }
+}

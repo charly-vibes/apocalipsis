@@ -30,3 +30,11 @@ Consumes the contracts of the three prior changes; is itself consumed by every p
 ## Open Questions
 
 None.
+
+## Testing methodology (hamel.dev)
+
+Testing-methodology reference for the matrix itself — Hamel Husain's evals/error-analysis writing (hamel.dev), the same source the portfolio's MCP-quality criteria came from (corpus 6ae945f9):
+
+- **Deterministic over LLM-as-judge**: every matrix case is a pure assertion — no model-judged checks; a deterministic conformance kit beats a judge on cost, determinism and replay.
+- **Error-analysis-driven case growth**: new matrix cases are added from *observed* failure samples (a server failed a way the matrix missed ⇒ new named case), never from speculative enumeration.
+- **Versioned eval corpus**: the matrix is versioned with the library; a conformance result names the matrix version, so green/ red is reproducible across time.
