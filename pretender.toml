@@ -52,5 +52,5 @@ mode = "gate"
 # Architecture boundaries (crystal/fluid): features may not import each
 # other; anything may use core. Enforced by pretender gate mode.
 [[boundaries]]
-from = "src/features/*"
+from = "src/features/**"
 may_use = ["src/core/**"]

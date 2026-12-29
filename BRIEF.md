@@ -37,12 +37,12 @@ none
 
 ## Recent
 
+- 79374dd4894f844fe6694814539e4c97abf84743 podras brief + curation; openspec changes link tracker ids (apocalipsis-2gw, apocalipsis-6a5, apocalipsis-qyq, apocalipsis-55f) (2026-12-29T23:43:42Z)
 - 2b689d4ffa780ff89e1cd43d11de38d23d94a991 Apply issue-review fixes: metadata sweep on all tickets (2026-12-29T21:32:19Z)
 - 0fc76cb57d6f0389fb9b99e60325125c24b47966 Record tracer-bullet issue review (passes 0-5): verdict NEEDS_UPDATES (2026-12-29T21:00:52Z)
 - 21781888dacc5e7e9aebe1934447f14d75077590 Close umbrella 211 (planning complete, absorbed by apply chain) — unblocks apocalipsis-2gw (2026-12-29T20:57:09Z)
 - 121403ba4336b5b75d2f774fe8f275d325506722 Create 4 apply tickets chained in apply order; 211 becomes umbrella (2026-12-29T20:56:46Z)
-- 4f02b6418afcbe54e3c771bc9e127dc3961bcbe5 Add specodelic dual-format layers to all 4 changes — spk compliant (2026-12-29T20:53:53Z)
-(12 more omitted)
+(13 more omitted)
 
 ## Health + confidence
 
@@ -55,11 +55,11 @@ Health: **amber** — basis: human — owner: charly — reason: human green dow
 | source | status | observed_at | staleness | detail |
 | --- | --- | --- | --- | --- |
 | beads | present | 2026-12-29T21:32:12Z | fresh | none |
-| git | present | 2026-12-29T21:32:19Z | fresh | none |
-| openspec | present | 2026-12-29T20:53:53Z | fresh | none |
+| git | present | 2026-12-29T23:43:42Z | fresh | none |
+| openspec | present | 2026-12-29T23:43:42Z | fresh | none |
 | whisper | missing | none | unknown | none |
 | curation | present | 2026-12-29T23:42:23Z | fresh | none |
 
 Curation: updated_at 2026-12-29T23:42:23Z; confirmed_at 2026-12-29T00:00:00Z.
 
-Freshness: generated_at 2026-12-29T23:43:41Z; per-source observed_at and staleness are listed above.
+Freshness: generated_at 2026-12-29T23:44:13Z; per-source observed_at and staleness are listed above.

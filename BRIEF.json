@@ -6,7 +6,7 @@
   "data": {
     "schema_version": "brief.v1",
     "as_of": "2026-12-29",
-    "generated_at": "2026-12-29T23:43:41.647985252Z",
+    "generated_at": "2026-12-29T23:44:13.987345829Z",
     "sources": [
       {
         "name": "beads",
@@ -18,14 +18,14 @@
       {
         "name": "git",
         "status": "present",
-        "observed_at": "2026-12-29T21:32:19Z",
+        "observed_at": "2026-12-29T23:43:42Z",
         "staleness": "fresh",
         "detail": null
       },
       {
         "name": "openspec",
         "status": "present",
-        "observed_at": "2026-12-29T20:53:53Z",
+        "observed_at": "2026-12-29T23:43:42Z",
         "staleness": "fresh",
         "detail": null
       },
@@ -190,6 +190,12 @@
     "needs_retriage": [],
     "recent": [
       {
+        "sha": "79374dd4894f844fe6694814539e4c97abf84743",
+        "committed_at": "2026-12-29T23:43:42Z",
+        "subject": "podras brief + curation; openspec changes link tracker ids (apocalipsis-2gw, apocalipsis-6a5, apocalipsis-qyq, apocalipsis-55f)",
+        "outcome": null
+      },
+      {
         "sha": "2b689d4ffa780ff89e1cd43d11de38d23d94a991",
         "committed_at": "2026-12-29T21:32:19Z",
         "subject": "Apply issue-review fixes: metadata sweep on all tickets",
@@ -212,12 +218,6 @@
         "committed_at": "2026-12-29T20:56:46Z",
         "subject": "Create 4 apply tickets chained in apply order; 211 becomes umbrella",
         "outcome": null
-      },
-      {
-        "sha": "4f02b6418afcbe54e3c771bc9e127dc3961bcbe5",
-        "committed_at": "2026-12-29T20:53:53Z",
-        "subject": "Add specodelic dual-format layers to all 4 changes — spk compliant",
-        "outcome": null
       }
     ],
     "health": {
@@ -239,11 +239,11 @@
     "truncation": {
       "applied": true,
       "omitted_counts": {
-        "recent": 12
+        "recent": 13
       }
     },
-    "head_sha": "2b689d4ffa780ff89e1cd43d11de38d23d94a991",
-    "source_hash": "eadb30fb28ba74c6189d7bc514b2629ecde7e3dea55973d7a14e1c8b26bc89d2",
+    "head_sha": "79374dd4894f844fe6694814539e4c97abf84743",
+    "source_hash": "bd17cca2b9b078cdab94021cb52dbd1042422c5e6e9854bb3f0083719bd54852",
     "warnings": [
       {
         "source": "whisper",
