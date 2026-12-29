@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "apocalipsis",
+  "project_id": "3bf681f3-fd86-4d9a-ae33-4ad4d1f77f10"
+}
