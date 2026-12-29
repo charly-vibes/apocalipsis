@@ -51,6 +51,10 @@ mode = "gate"
 
 # Architecture boundaries (crystal/fluid): features may not import each
 # other; anything may use core. Enforced by pretender gate mode.
-[[boundaries]]
-from = "src/features/**"
-may_use = ["src/core/**"]
+# [[boundaries]] table removed (2026-12-29): pretender has no import capture for
+# TypeScript yet (fail-closed on every TS file). The crystal/fluid boundary rule
+# (features may use core + own subtree, never sibling features) is enforced by
+# eslint no-restricted-imports on src/features/** instead. Restore this table
+# when pretender ships a TS import-capture adapter.
+# from = "src/features/**"
+# may_use = ["src/core/**"]
