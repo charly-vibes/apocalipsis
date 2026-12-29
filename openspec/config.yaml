@@ -1,13 +1,23 @@
 schema: spec-driven
 
 # Project context (optional)
-# Add only constraints that should guide OpenSpec artifacts and workflows.
-# Include constraints an agent cannot infer by reading the code.
-# Keep general project documentation and discoverable codebase facts out.
-# Example:
-#   context: |
-#     Designs and tasks must cover Windows, macOS, and Linux
-#     Write all artifacts in Spanish
+context: |
+  apocalipsis is a shared TypeScript library of building blocks for stateless,
+  statically-deployable MCP servers on Cloudflare Workers (genesis analogue for MCPs).
+  Direction-of-record: .wai/projects/apocalipsis/designs/2026-12-29-apocalipsis-design-matrix-main-features-direc.md
+  (F0 unified envelope, F1 schema-first zod envelope, F2 shared error taxonomy,
+  F3 offset/limit pagination, F4 pinnable sha256-stamped datasets, F5 thin defineMcp,
+  F6 vitest conformance matrix).
+  Non-goals until a consumer demands them: OAuth, mutation/consent, cursors,
+  Durable Objects, ETag revalidation, server generators.
+  Layout: src/core (substrate) vs src/features (governed capabilities; features never import each other).
+
+# Per-artifact rules (optional)
+rules:
+  specs:
+    - 'Each requirement: one-sentence intent, 2-3 concrete examples, one explicit "not now" boundary'
+  tasks:
+    - 'Tasks are TDD-shaped: every task names its failing test first (RED) before implementation'
 
 # Per-artifact rules (optional)
 # Add custom rules for specific artifacts.
