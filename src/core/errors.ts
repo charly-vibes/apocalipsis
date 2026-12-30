@@ -19,7 +19,7 @@ const RETRYABLE_BY_CODE: Record<ErrorCode, boolean> = {
   NOT_FOUND: false,
   INVALID_INPUT: false,
   SOURCE_UNAVAILABLE: true,
-  STALE_DATASET: false,
+  STALE_DATASET: true,
   PAGINATION_OUT_OF_RANGE: false,
   ENVELOPE_INVALID: false,
 };
