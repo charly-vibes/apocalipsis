@@ -1,5 +1,5 @@
 // Purpose: Zod schemas and validation helpers for the MCP result envelope.
-// Responsibilities: provenance/success/error schemas, derived types, non-throwing validation, invalid-envelope fallback body.
+// Responsibilities: provenance/success/error schemas, derived types, non-throwing validation, invalid-envelope fallback body, derived output schema, item dataset_version echo.
 // Rationale: schema-first single source of truth so wrappers and features share one envelope contract.
 import { z } from "zod";
 
@@ -72,4 +72,18 @@ export function envelopeInvalidFallback(
     message: "Envelope failed schema validation; request not processed",
     reason,
   };
+}
+
+export function outputSchemaFor(toolName: string): Record<string, unknown> {
+  return { ...z.toJSONSchema(envelopeSuccessSchema), title: toolName };
+}
+
+export function withItemEcho<T extends Record<string, unknown>>(
+  items: readonly T[],
+  provenance: Provenance,
+): Array<T & { dataset_version: string }> {
+  return items.map((item) => ({
+    ...item,
+    dataset_version: provenance.dataset_version,
+  }));
 }
