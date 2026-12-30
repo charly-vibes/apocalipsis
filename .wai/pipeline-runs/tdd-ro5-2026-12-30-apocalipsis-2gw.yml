@@ -1,0 +1,11 @@
+run_id: tdd-ro5-2026-12-30-apocalipsis-2gw
+pipeline: tdd-ro5
+topic: apocalipsis-2gw
+created_at: '2026-12-30T00:21:50.856510884+00:00'
+current_step: 0
+approvals: {}
+epic: null
+child_issues: []
+child_runs: []
+handoff_artifact: null
+bypasses: []
