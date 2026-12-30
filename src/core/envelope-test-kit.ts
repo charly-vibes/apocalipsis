@@ -88,27 +88,28 @@ export function assertCodeMapping(
   return { pass: true };
 }
 
-const validProvenance = {
+// Minimal literals; schemas derive the fixtures so kit data cannot drift from the contract.
+const validProvenance = provenanceSchema.parse({
   source: "https://example.test/dataset",
   edition_date: "2026-12-01",
   retrieved_at: "2026-12-29T00:00:00Z",
   dataset_version: "v42",
   status: "verified",
-} as const;
+});
 
 export const fixtures = {
   validProvenance,
-  validSuccessEnvelope: {
+  validSuccessEnvelope: envelopeSuccessSchema.parse({
     ok: true,
     result: [{ id: "record-1", dataset_version: "v42" }],
     provenance: validProvenance,
     meta: {},
-  },
-  validErrorEnvelope: {
+  }),
+  validErrorEnvelope: envelopeErrorSchema.parse({
     ok: false,
     error: { code: "NOT_FOUND", message: "unknown record id", retryable: false },
     provenance: validProvenance,
-  },
+  }),
   invalidProvenance: {
     edition_date: "2026-12-01",
     retrieved_at: "2026-12-29T00:00:00Z",

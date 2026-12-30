@@ -4,7 +4,21 @@
   "private": true,
   "type": "module",
   "description": "Shared TypeScript building blocks for stateless, statically-deployable MCP servers (Cloudflare Workers) — the genesis analogue for MCPs.",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    "./core/envelope": {
+      "types": "./dist/core/envelope.d.ts",
+      "import": "./dist/core/envelope.js"
+    },
+    "./core/errors": {
+      "types": "./dist/core/errors.d.ts",
+      "import": "./dist/core/errors.js"
+    }
+  },
   "scripts": {
+    "build": "tsc -p tsconfig.json",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "test": "vitest run"
