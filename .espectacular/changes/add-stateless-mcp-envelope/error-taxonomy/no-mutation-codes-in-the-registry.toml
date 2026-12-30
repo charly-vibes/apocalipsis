@@ -1,0 +1,9 @@
+id = "no-mutation-codes-in-the-registry"
+description = "Enumerating the taxonomy registry yields exactly the six codes, with no consent, approval, or mutation codes."
+archetype = "NR"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=taxonomy registry is exactly the six codes"

@@ -1,0 +1,9 @@
+id = "invalid-envelope-falls-back-to-the-protocol-level"
+description = "An envelope failing self-validation at return time yields a protocol-level internal error with body code ENVELOPE_INVALID, not the failing envelope."
+archetype = "BP"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=fallback is a protocol-level ENVELOPE_INVALID"

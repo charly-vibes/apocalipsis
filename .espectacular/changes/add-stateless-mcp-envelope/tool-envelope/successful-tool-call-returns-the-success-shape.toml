@@ -1,0 +1,9 @@
+id = "successful-tool-call-returns-the-success-shape"
+description = "A completing tool returns {ok:true,result,provenance,meta} with meta always present; pagination fields only for list tools."
+archetype = "CE"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=success envelope accepted with meta"

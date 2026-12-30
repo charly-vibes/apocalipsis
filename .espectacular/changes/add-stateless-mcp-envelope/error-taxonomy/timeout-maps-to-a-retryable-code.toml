@@ -1,0 +1,9 @@
+id = "timeout-maps-to-a-retryable-code"
+description = "An origin or dataset access timeout maps to SOURCE_UNAVAILABLE with retryable true, never NOT_FOUND."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=exception mapping"

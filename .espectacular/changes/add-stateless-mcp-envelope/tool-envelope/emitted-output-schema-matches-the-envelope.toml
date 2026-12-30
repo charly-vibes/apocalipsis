@@ -1,0 +1,9 @@
+id = "emitted-output-schema-matches-the-envelope"
+description = "A registered tool's outputSchema is derived from the envelope schemas via outputSchemaFor, titled with the tool name."
+archetype = "CE"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=titled with the tool name"

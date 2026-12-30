@@ -1,0 +1,9 @@
+id = "page-slicing-preserves-dataset-identity"
+description = "Every list item carries a dataset_version echo, so a single sliced item still identifies its dataset version."
+archetype = "CE"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=stamps dataset_version on every item"

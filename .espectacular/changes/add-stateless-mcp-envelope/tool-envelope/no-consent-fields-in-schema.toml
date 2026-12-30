@@ -1,0 +1,9 @@
+id = "no-consent-fields-in-schema"
+description = "The envelope schemas contain no consent, approval, or mutation-related fields (design matrix F0 non-goal)."
+archetype = "NR"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=envelope schemas carry no consent"

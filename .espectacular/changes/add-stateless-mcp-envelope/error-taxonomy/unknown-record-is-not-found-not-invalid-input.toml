@@ -1,0 +1,9 @@
+id = "unknown-record-is-not-found-not-invalid-input"
+description = "A well-formed but absent record id yields error code NOT_FOUND with retryable false."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=domainError emits the envelope error shape"

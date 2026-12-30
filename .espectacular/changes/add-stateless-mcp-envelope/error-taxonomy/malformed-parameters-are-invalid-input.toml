@@ -1,0 +1,9 @@
+id = "malformed-parameters-are-invalid-input"
+description = "A structurally invalid argument yields error code INVALID_INPUT with retryable false."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=passes on the expected mapping"

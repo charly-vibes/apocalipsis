@@ -1,0 +1,9 @@
+id = "domain-failure-returns-the-error-shape-never-a-thrown-protocol-fault"
+description = "A domain condition returns {ok:false,error:{code,message,retryable},provenance} and emits no JSON-RPC protocol error."
+archetype = "CE"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=domainError emits the envelope error shape"

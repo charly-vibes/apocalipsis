@@ -1,0 +1,9 @@
+id = "fetch-failure-maps-deterministically"
+description = "A network error from the origin fetch deterministically maps to SOURCE_UNAVAILABLE via the shared helper."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=passes on the expected mapping"

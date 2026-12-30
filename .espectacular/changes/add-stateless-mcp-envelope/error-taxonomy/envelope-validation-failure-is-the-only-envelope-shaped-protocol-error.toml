@@ -1,0 +1,9 @@
+id = "envelope-validation-failure-is-the-only-envelope-shaped-protocol-error"
+description = "Only envelope self-validation failure produces a protocol error, using body code ENVELOPE_INVALID; domain conditions travel inside the envelope."
+archetype = "BP"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=fallback is a protocol-level ENVELOPE_INVALID"

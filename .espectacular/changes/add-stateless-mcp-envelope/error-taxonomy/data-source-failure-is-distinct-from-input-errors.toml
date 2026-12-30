@@ -1,0 +1,9 @@
+id = "data-source-failure-is-distinct-from-input-errors"
+description = "An unreachable dataset or origin maps to SOURCE_UNAVAILABLE with retryable true, distinct from INVALID_INPUT."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=exception mapping"

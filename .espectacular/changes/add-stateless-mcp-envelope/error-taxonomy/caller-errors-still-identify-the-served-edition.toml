@@ -1,0 +1,9 @@
+id = "caller-errors-still-identify-the-served-edition"
+description = "A caller-side domain error envelope still carries provenance echoing the served dataset_version."
+archetype = "CE"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=domainError emits the envelope error shape"

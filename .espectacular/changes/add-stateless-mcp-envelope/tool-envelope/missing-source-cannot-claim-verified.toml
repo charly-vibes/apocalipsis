@@ -1,0 +1,9 @@
+id = "missing-source-cannot-claim-verified"
+description = "Constructing provenance with status verified and no source is rejected at the schema, so it never reaches the wire."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=missing source cannot claim verified"
