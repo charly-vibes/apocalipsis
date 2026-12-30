@@ -1,0 +1,9 @@
+id = "replay-must-be-byte-identical"
+description = "Replaying an identical request against the same dataset version passes only if both responses are byte-identical, including meta (retrieved_at excluded); per-call counters violate replay."
+archetype = "SA"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=4.1 full matrix passes via expectConformant; report is complete, ordered, versioned"

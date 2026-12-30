@@ -1,0 +1,9 @@
+id = "red-before-implementation"
+description = "expectConformant(handle) for a not-yet-implemented tool fails RED with a report naming each unmet matrix case, so consumers integrate via one vitest assertion."
+archetype = "SA"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=3.1 rejects on a stub violating all cases; report names all eight"

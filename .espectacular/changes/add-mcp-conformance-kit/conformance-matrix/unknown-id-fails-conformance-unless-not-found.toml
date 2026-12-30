@@ -1,0 +1,9 @@
+id = "unknown-id-fails-conformance-unless-not-found"
+description = "Probing a tool with a well-formed but absent record id passes the matrix only when the response is a NOT_FOUND domain error inside the envelope; a success answer violates unknown_id."
+archetype = "SA"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=record probes answered with success => exactly [unknown_id, invalid_input]"

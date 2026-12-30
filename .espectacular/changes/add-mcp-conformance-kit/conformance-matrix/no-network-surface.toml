@@ -1,0 +1,9 @@
+id = "no-network-surface"
+description = "The kit's public API contains only in-process functions over server handles — no URL fetching, no deploy targets; the exported case functions are enumerable and individually runnable."
+archetype = "SA"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=cases are individually exported and runnable as subsets"

@@ -1,0 +1,9 @@
+id = "missing-source-cannot-claim-verified"
+description = "Every successful result must carry provenance with source present whenever status is verified; a verified-without-source tool fails missing_source_not_verified, naming the tool."
+archetype = "SA"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=dirty verified-without-source tool => exactly [missing_source_not_verified], naming the tool"

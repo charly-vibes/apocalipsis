@@ -1,0 +1,9 @@
+id = "reconnect-needs-no-session"
+description = "Simulating a client reconnect with a fresh handle and the same request passes only if the response matches the original — no protocol session dependency; per-call counters violate reconnect."
+archetype = "SA"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=per-call counter in list results => exactly [replay, concurrent_reads, reconnect]"

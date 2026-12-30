@@ -1,0 +1,9 @@
+id = "hash-mismatch-fails-loudly"
+description = "When served content does not hash to the manifest's recorded sha256, verifyDatasetIntegrity fails naming the dataset and both hashes."
+archetype = "SA"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=bundled: fails naming dataset and both hashes on mismatch"
