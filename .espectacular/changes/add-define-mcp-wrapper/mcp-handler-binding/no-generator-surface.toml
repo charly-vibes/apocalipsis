@@ -1,0 +1,9 @@
+id = "no-generator-surface"
+description = "The wrapper's public API exposes only registration/wiring functions — no manifest parsing, no code generation — and stays below 200 source LOC."
+archetype = "BP"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=wrapper source stays under 200 LOC excluding blanks and comment-only lines"

@@ -1,0 +1,9 @@
+id = "tool-listing-reflects-the-registry-exactly"
+description = "Listing tools of a defineMcp server yields exactly the registered tools with their declared names, descriptions, and input schemas."
+archetype = "BP"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=tools/list yields exactly the registered names, descriptions, input schemas"

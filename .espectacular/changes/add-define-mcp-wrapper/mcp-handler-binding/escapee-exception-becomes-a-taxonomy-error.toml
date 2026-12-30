@@ -1,0 +1,12 @@
+id = "escapee-exception-becomes-a-taxonomy-error"
+description = "An unexpected exception escaping a tool handler is mapped via errorOf and returned as the taxonomy domain error inside the envelope, not a protocol fault."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=fetch-type escapee maps to SOURCE_UNAVAILABLE inside the envelope"
+
+[[tests.vitest]]
+flags = "--testNamePattern=ZodError escapee maps to INVALID_INPUT; violating return still takes the fallback (ordering)"

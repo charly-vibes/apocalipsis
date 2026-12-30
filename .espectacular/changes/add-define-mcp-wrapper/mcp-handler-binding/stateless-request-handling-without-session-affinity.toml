@@ -1,0 +1,12 @@
+id = "stateless-request-handling-without-session-affinity"
+description = "Two requests for the same tool arriving on different isolates are served independently; defineMcp holds no shared protocol session state."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=two instances serve independent registries with no shared session state"
+
+[[tests.vitest]]
+flags = "--testNamePattern=serves stateless fetch requests end to end"

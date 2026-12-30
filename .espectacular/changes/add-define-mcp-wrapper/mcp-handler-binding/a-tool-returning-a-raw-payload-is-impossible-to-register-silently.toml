@@ -1,0 +1,9 @@
+id = "a-tool-returning-a-raw-payload-is-impossible-to-register-silently"
+description = "A tool handler return failing envelope validation produces the ENVELOPE_INVALID protocol fallback (-32603); the raw payload never reaches the client."
+archetype = "BP"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=schema-violating return yields ENVELOPE_INVALID protocol fallback; raw payload withheld"

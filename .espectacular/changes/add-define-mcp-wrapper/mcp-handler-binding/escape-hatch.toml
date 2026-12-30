@@ -1,0 +1,9 @@
+id = "escape-hatch"
+description = "Taking the wrapped server's official handler directly functions as the unmodified official handler would, with only the registered tools wired."
+archetype = "BP"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=createStatelessServer attaches to a manually built transport pair"
