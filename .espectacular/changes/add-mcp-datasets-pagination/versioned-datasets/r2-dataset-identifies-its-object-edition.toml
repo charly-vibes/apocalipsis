@@ -1,0 +1,9 @@
+id = "r2-dataset-identifies-its-object-edition"
+description = "An R2-sourced dataset loaded on a fresh isolate reports dataset_version equal to the version recorded for that object in its manifest."
+archetype = "SA"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=r2 bytes parse to the JSON document under the manifest version"

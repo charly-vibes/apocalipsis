@@ -1,0 +1,9 @@
+id = "replay-determinism"
+description = "The same page request twice against the same dataset version yields identical responses, including item dataset_version echoes."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=same request twice against the same version is byte-identical"

@@ -1,0 +1,9 @@
+id = "replay-yields-identical-bytes"
+description = "Two loads of the same dataset on the same isolate return byte-identical content and the same version."
+archetype = "SA"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=sequential second load does not re-fetch and stays byte-identical"

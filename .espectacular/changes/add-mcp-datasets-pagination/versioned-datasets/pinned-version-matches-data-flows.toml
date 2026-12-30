@@ -1,0 +1,9 @@
+id = "pinned-version-matches-data-flows"
+description = "Pinning the currently served version lets the load succeed and carry that version."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=pin honored when it matches the served version"

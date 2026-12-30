@@ -1,0 +1,9 @@
+id = "no-cursor-parameters"
+description = "The pagination interface exposes offset/limit only — no cursor token and no sort contract beyond stable dataset order."
+archetype = "NR"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=propagates malformed input as a taxonomy INVALID_INPUT error envelope"

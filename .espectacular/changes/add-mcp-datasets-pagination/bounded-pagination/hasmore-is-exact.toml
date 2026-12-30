@@ -1,0 +1,9 @@
+id = "hasmore-is-exact"
+description = "hasMore flips false exactly when a page ends at total, and is true otherwise."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=hasMore flips exactly at total"

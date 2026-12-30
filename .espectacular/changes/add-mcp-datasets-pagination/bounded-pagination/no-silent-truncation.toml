@@ -1,0 +1,9 @@
+id = "no-silent-truncation"
+description = "A bounded response is detectable from meta alone: hasMore is always authoritative, so no page ends without it."
+archetype = "CE"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=composes item echo, pagination meta, and full provenance"

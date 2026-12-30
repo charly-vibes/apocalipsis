@@ -1,0 +1,9 @@
+id = "malformed-offset-is-invalid-input-distinct-from-range-clamp"
+description = "A negative or non-integer offset returns a retryable:false INVALID_INPUT domain error; range clamping never applies to malformed shapes."
+archetype = "BP"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=malformed offset/limit is INVALID_INPUT retryable:false, distinct from range clamp"

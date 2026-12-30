@@ -1,0 +1,9 @@
+id = "no-per-request-revalidation"
+description = "Loading a dataset twice within one isolate lifetime performs no conditional GET or origin revalidation on the second load."
+archetype = "NR"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=sequential second load does not re-fetch and stays byte-identical"

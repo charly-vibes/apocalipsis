@@ -1,0 +1,9 @@
+id = "empty-dataset"
+description = "A dataset version with zero records pages to an empty result with meta {total: 0, offset: 0, hasMore: false}."
+archetype = "BP"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=empty dataset yields {total:0, offset:0, hasMore:false}"

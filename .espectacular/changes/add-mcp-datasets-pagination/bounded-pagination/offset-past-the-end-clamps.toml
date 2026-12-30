@@ -1,0 +1,9 @@
+id = "offset-past-the-end-clamps"
+description = "An offset exceeding total pages empty, echoes the clamped offset (total), and reports hasMore false without erroring."
+archetype = "BP"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=offset past total clamps to total and echoes the clamped offset"

@@ -1,0 +1,9 @@
+id = "oversized-limit-is-capped-not-errored"
+description = "A limit above the hard cap returns at most cap items with hasMore computed against the true total, not an error."
+archetype = "BP"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=caps oversized limits at cap with hasMore against true total"

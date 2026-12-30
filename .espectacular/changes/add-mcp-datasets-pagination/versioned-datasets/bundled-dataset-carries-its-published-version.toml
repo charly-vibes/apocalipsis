@@ -1,0 +1,9 @@
+id = "bundled-dataset-carries-its-published-version"
+description = "A bundled-JSON dataset registered with a manifest hash loads with dataset_version equal to the manifest's sha256."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=carries its published version, the manifest sha256"

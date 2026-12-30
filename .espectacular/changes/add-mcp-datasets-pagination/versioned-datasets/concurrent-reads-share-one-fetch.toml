@@ -1,0 +1,9 @@
+id = "concurrent-reads-share-one-fetch"
+description = "Multiple simultaneous loads of the same R2 dataset on one isolate trigger exactly one origin fetch and all receive identical content."
+archetype = "SA"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=concurrent loads share exactly one origin fetch with identical content"

@@ -1,0 +1,9 @@
+id = "pinned-version-no-longer-served-explicit-staleness"
+description = "A stale pin fails with a retryable STALE_DATASET domain error naming expected vs got instead of shifting data under the caller."
+archetype = "PF"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=stale pin yields retryable STALE_DATASET naming expected vs got, never throws"

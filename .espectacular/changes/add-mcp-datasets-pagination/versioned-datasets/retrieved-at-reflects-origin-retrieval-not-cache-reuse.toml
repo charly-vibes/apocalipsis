@@ -1,0 +1,9 @@
+id = "retrieved-at-reflects-origin-retrieval-not-cache-reuse"
+description = "A dataset served from the isolate cache keeps the original origin fetch retrieved_at for every served copy, not the cache-hit time."
+archetype = "SA"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=retrieved_at is frozen at origin fetch, not cache-hit time"

@@ -1,0 +1,9 @@
+id = "zero-limit-is-invalid-input"
+description = "A limit of 0 returns an INVALID_INPUT domain error, since a page must contain at least one item if any exist."
+archetype = "BP"
+status = "active"
+superseded_by = ""
+authored_with = "0.13.0"
+
+[[tests.vitest]]
+flags = "--testNamePattern=malformed offset/limit is INVALID_INPUT retryable:false, distinct from range clamp"
